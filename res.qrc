@@ -1,0 +1,22 @@
+<RCC>
+    <qresource prefix="/">
+        <file>QtResource/BackGroundImage.jpg</file>
+        <file>QtResource/BackGroundMusic.mp3</file>
+        <file>QtResource/BeginPhoto.jpg</file>
+        <file>QtResource/FirstPhoto.jpg</file>
+        <file>QtResource/GoldenBall.png</file>
+        <file>QtResource/Icon.jpg</file>
+        <file>QtResource/photo.jpg</file>
+        <file>QtResource/PlayButton.png</file>
+        <file>QtResource/SelectButton.png</file>
+        <file>QtResource/BackButton.png</file>
+        <file>QtResource/BackSelectButton.png</file>
+        <file>QtResource/Title.png</file>
+        <file>QtResource/MainTitle.png</file>
+        <file>QtResource/HarryPotter.png</file>
+        <file>QtResource/HarryPotter.jpg</file>
+        <file>QtResource/Bludger.png</file>
+        <file>QtResource/Fail.png</file>
+        <file>QtResource/Success.png</file>
+    </qresource>
+</RCC>
